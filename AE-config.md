@@ -38,7 +38,6 @@ resample = {
 - `batch_size`: int
 - `val_size`: int, Optional
 - `test_size`: int, 0
-- `loss`: string, 'mse'
 - `label_param`: Optional
 - `rescale`: Optional
 - `activity_regularizer`: Optional
