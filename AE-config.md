@@ -27,9 +27,11 @@ resample = {
 - `features_config = None
 - `model_name`: string
 - `scaler_func`: dict, scaler method`:
-```{
+```
+{
     'name'`: 'StandardScaler'
-}```
+}
+```
 - `model_type`: string, ('ae_model')
 - `learning_rate`: float, learning rate
 - `epochs`: int, number of epochs
@@ -42,16 +44,19 @@ resample = {
 - `activity_regularizer`: Optional
 - `kernel_initializer`: tf.keras.initializers
 - `kernel_regularizer`: tf.keras.regularizers, use orthogonality`:
-```WeightsOrthogonality(
+```
+WeightsOrthogonality(
     encoding_dim,
     weightage=ortho_weightage,
     axis=0,
     regularizer={'name'`: l_name, 'params'`: {l_name`: l}}
-)```
+)
+```
 - `callback_activity_regularizer`: boolean, use callback (False)
 - `kernel_constraint`: tf.keras.constraints, use `NonNegAndUnitNorm(max_value=1., axis=0)`
 - `callbacks`: Dict, keras callbacks, ex`:
-```callbacks = {
+```
+callbacks = {
     'EarlyStopping'`: {
         'monitor'`: 'val_loss',
         'min_delta'`: 1e-3,
@@ -60,10 +65,12 @@ resample = {
         'verbose'`: 1,
         'restore_best_weights'`: True
     }
-}```
+}
+```
 - `data_specs`: Dict[Dict], with keys 0, 1, 2, ..., N, for each cv fold  with keys, 'start', 'val_start', 'test_start' (Optional) and 'end', ex`:
 
-```data_specs = {
+```
+data_specs = {
     0`: {
         'start'`: '2016-06-30',
         'val_start'`: '2019-11-13',
@@ -76,4 +83,5 @@ resample = {
         'test_start'`: '2020-01-12',
         'end'`: '2020-02-11'
     }
-}```
+}
+```
