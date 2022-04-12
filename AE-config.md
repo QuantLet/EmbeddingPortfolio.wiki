@@ -1,16 +1,19 @@
 # Parameters
 
 - `dataset`: name of dataset, 'dataset1' or 'dataset2'
-- show_plot: boolean
-- save: boolean: save the result
-- nmf_model: path to nmf model weights
-- resample: dict, resample method, ex:
-```resample = {
+- `show_plot`: boolean
+- `save`: boolean: save the result
+- `nmf_model`: path to nmf model weights
+- `resample`: dict, resample method, ex:
+
+```
+resample = {
     'method': 'nbb',
     'where': ['train'],
     'block_length': 60,
     'when': 'each_epoch'
-}```
+}
+```
 
 - seed: Optional, random seed
 - encoding_dim: int, encoding dimension
