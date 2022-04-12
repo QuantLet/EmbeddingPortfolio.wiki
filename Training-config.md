@@ -1,4 +1,11 @@
+# Intro
+
+For autoencoder training modify the `config/ae_config.py` and for NMF training, `config/nmf_config.py`.
+The training configuration parameters are shared for ae and nmf config, but of course nmf config has less configuration.
+
 # Parameters
+
+
 
 - `dataset`: name of dataset, 'dataset1' or 'dataset2'
 - `show_plot`: boolean
